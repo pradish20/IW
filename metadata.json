@@ -1,0 +1,8 @@
+{
+  "name": "IW Industry World",
+  "description": "Professional industrial recruitment event and corporate sponsorship verification portal built with React, TypeScript, and Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
